@@ -1,0 +1,23 @@
+# ===== Virtual Environment =====
+**/chat/
+chat/
+venv/
+.venv/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== Streamlit Secrets =====
+.streamlit/secrets.toml
+.env
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Logs =====
+*.log
+
+# ===== OS files =====
+Thumbs.db
